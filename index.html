@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCUteria</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" type="module"></script>
+
+
+</head>
+<body>
+    <header>
+        <!-- Imagen cabezal -->
+        <img src="ucuteria.png" alt="logo de la empresa">
+        <!-- Secciones -->
+        <div>
+            <p>Menu</p>
+            <p>Nosotros</p>
+            <p>Contacto</p>
+            <label class="switch">
+              <input type="checkbox" role="switch">
+              <span class="slider"></span>
+            </label>
+
+        </div>
+        <!-- Menú -->
+        <button type="button" id="openMenu">
+            <img src="menu_24dp_000000_FILL0_wght400_GRAD0_opsz24.png" alt="imagen menu">
+        </button>
+
+    </header>
+    <!-- Buscardor -->
+    <div id="divBuscarProductos">
+        <input type="input" id="busqueda" placeholder="Buscar productos">        
+    </div>
+    <!-- Categorías -->
+    <div id="divCategorias">
+        <button type="button" id="catTodos"> <img src="selectAll.png" alt="Seleccionar todos">Todos</button>
+        <button id="catCafe">Café</button>
+        <button id="catTe">Té</button>
+        <button id="catPasteleria">Pasteleria</button>
+        <button id="catSandwich">Sandiwches</button>
+    </div>
+    
+    <!-- Ordenar (desplegable) -->
+    <div>
+        <h6>Ordenar por</h6>
+        <select name="" id="">
+            <option value="nombre">Nombre (A-Z)</option>
+            <option value="precioAsc">Precio Ascendente</option>
+            <option value="precioDesc">Precio Descendente</option>
+        </select>
+    </div>
+
+    <!-- Grilla de productos (usa la funcion listarProductos de script.js)-->
+    <div id="grilla">
+       
+    </div>
+</body>
+</html>
